@@ -1,0 +1,80 @@
+:root{
+  --bg:#0b0f14;
+  --panel:#0f1722;
+  --text:#e8eef7;
+  --muted:#a9b4c2;
+  --brand:#f2b705; /* metal yellow */
+  --line:#223043;
+  --max:1100px;
+}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0;font-family:ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans TC","PingFang TC","Microsoft JhengHei",Arial,sans-serif;background:linear-gradient(180deg,var(--bg),#080b10 60%);color:var(--text)}
+a{color:inherit;text-decoration:none}
+a:hover{opacity:.9}
+.container{max-width:var(--max);margin:0 auto;padding:0 18px}
+
+/* Header */
+.header{position:sticky;top:0;z-index:50;
+  background:rgba(11,15,20,.92);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid rgba(34,48,67,.9);
+  box-shadow:0 10px 28px rgba(0,0,0,.35);
+}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:14px 0}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800;letter-spacing:.3px}
+.brand .mark{width:34px;height:34px;border-radius:9px;background:conic-gradient(from 210deg,var(--brand),#ffdb6e 30%,#2a3340 70%,var(--brand));box-shadow:0 0 0 1px rgba(255,255,255,.08) inset}
+.brand small{display:block;color:var(--muted);font-weight:600;letter-spacing:0}
+.menu{display:flex;flex-wrap:wrap;gap:14px;color:var(--muted);font-weight:650}
+.menu a{padding:8px 10px;border-radius:10px}
+.menu a.active,.menu a:hover{background:rgba(242,183,5,.10);color:var(--text)}
+
+/* Hero */
+.hero{padding:40px 0 18px}
+.hero-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:22px;align-items:stretch}
+@media (max-width:900px){.hero-grid{grid-template-columns:1fr;}}
+.h-title{font-size:38px;line-height:1.15;margin:0 0 10px;font-weight:900}
+.h-sub{color:var(--muted);font-size:16px;line-height:1.7;margin:0 0 18px}
+.badges{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0}
+.badge{border:1px solid rgba(34,48,67,.9);background:rgba(15,23,34,.7);padding:9px 10px;border-radius:999px;color:var(--text);font-weight:700}
+.badge span{color:var(--brand)}
+.panel{background:rgba(15,23,34,.72);border:1px solid rgba(34,48,67,.8);border-radius:18px;overflow:hidden}
+.panel .p-body{padding:14px 14px 6px}
+.panel .p-body h3{margin:0 0 6px;font-size:16px}
+.panel .p-body p{margin:0 0 10px;color:var(--muted);line-height:1.7}
+.panel img{display:block;width:100%;height:auto}
+
+/* Sections */
+.section{padding:26px 0}
+.section h2{margin:0 0 12px;font-size:22px}
+.section p{color:var(--muted);line-height:1.75;margin:0 0 12px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+@media (max-width:900px){.grid3{grid-template-columns:1fr;}}
+.card{background:rgba(15,23,34,.62);border:1px solid rgba(34,48,67,.8);border-radius:16px;padding:14px}
+.card h3{margin:0 0 6px;font-size:16px}
+.card p{margin:0;color:var(--muted);line-height:1.75}
+.kv{display:flex;flex-wrap:wrap;gap:10px;margin-top:10px}
+.kv .pill{border:1px dashed rgba(242,183,5,.45);color:var(--text);padding:8px 10px;border-radius:999px;font-weight:750}
+.kv .pill b{color:var(--brand)}
+
+/* Gallery */
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+@media (max-width:900px){.gallery{grid-template-columns:1fr 1fr;}}
+@media (max-width:520px){.gallery{grid-template-columns:1fr;}}
+.gallery img{width:100%;height:220px;object-fit:cover;border-radius:14px;border:1px solid rgba(34,48,67,.8)}
+.note{font-size:13px;color:var(--muted)}
+
+/* Footer */
+.footer{padding:26px 0 34px;margin-top:26px;
+  background:rgba(15,23,34,.35);
+  border-top:1px solid rgba(34,48,67,.9);
+  box-shadow:0 -14px 30px rgba(0,0,0,.28);
+}
+.footer .cols{display:grid;grid-template-columns:1.2fr .8fr;gap:14px}
+@media (max-width:900px){.footer .cols{grid-template-columns:1fr;}}
+.footer a{color:var(--text)}
+.footer .muted{color:var(--muted);line-height:1.75}
+
+.table{width:100%;border-collapse:collapse;overflow:hidden;border-radius:14px;border:1px solid rgba(34,48,67,.8)}
+.table th,.table td{padding:12px 12px;border-bottom:1px solid rgba(34,48,67,.6);text-align:left}
+.table th{background:rgba(15,23,34,.72);color:var(--text);font-weight:850}
+.table td{color:var(--muted)}

@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="zh-Hant-TW"><head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>聯絡我們｜MetalCutTech 長鋐科技股份有限公司</title>
+  <meta name="description" content="聯絡 MetalCutTech 長鋐科技股份有限公司｜台中市后里區南村路 341-3 號｜市話 04-25583333" />
+  <link rel="stylesheet" href="/assets/style.css" />
+</head><body>
+  <header class="header"><div class="container"><div class="nav">
+    <a class="brand" href="/"><span class="mark" aria-hidden="true"></span><div><div>MetalCutTech 長鋐科技股份有限公司</div><small>金屬加工代工｜台中后里</small></div></a>
+    <nav class="menu" aria-label="主選單">
+      <a href="/">首頁</a><a href="/pages/about.html">公司簡介</a><a href="/pages/capabilities.html">加工能力</a><a href="/pages/machines.html">設備與產能</a><a href="/pages/quality.html">品質與量測</a><a href="/pages/contact.html">聯絡我們</a>
+    </nav>
+  </div></div></header>
+
+  <main>
+    <section class="section"><div class="container">
+      <h2>聯絡我們</h2>
+<div class="grid3">
+        <div class="card"><h3>市話</h3><p><a href="tel:+886-4-25583333">04-25583333</a></p></div>
+        <div class="card"><h3>Email</h3><p><a href="mailto:info@metalcuttech.com">info@metalcuttech.com</a></p></div>
+        <div class="card"><h3>地址</h3><p>42147 台中市后里區南村路 341-3 號</p></div>
+      </div>
+
+      <div class="card" style="margin-top:14px">
+        <h3>公司資訊</h3>
+        <p class="muted">傳真：04-25588833<br/>統編：60310681</p>
+      </div>
+
+      <p class="note">DNS 掛上後，我可以再補：Google 地圖嵌入、以及一鍵導航連結。</p>
+    </div></section>
+  </main>
+
+  <footer class="footer"><div class="container"><div class="cols">
+    <div><div class="brand" style="gap:10px"><span class="mark" aria-hidden="true"></span><div><div>MetalCutTech 長鋐科技股份有限公司</div><small>金屬加工代工（車・銑・磨）</small></div></div>
+      <p class="muted">模具業 15+ 年經驗，專注品質與交期。代表客戶：上銀科技 HIWIN。</p></div>
+    <div><div class="muted">市話：<a href="tel:+886-4-25583333">04-25583333</a><br/>傳真：04-25588833<br/>Email：<a href="mailto:info@metalcuttech.com">info@metalcuttech.com</a><br/>地址：42147 台中市后里區南村路 341-3 號<br/>統編：60310681</div></div>
+  </div><p class="note">© <span id="y"></span> MetalCutTech.</p></div></footer>
+  <script src="/assets/site.js"></script><script>document.getElementById('y').textContent=new Date().getFullYear();</script>
+</body></html>

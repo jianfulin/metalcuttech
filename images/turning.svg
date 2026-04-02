@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 240" width="100%" height="100%">
+  <rect width="400" height="240" fill="#0b0f14"/>
+  <defs>
+    <linearGradient id="metal" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#334455"/>
+      <stop offset="30%" stop-color="#a9b4c2"/>
+      <stop offset="70%" stop-color="#151c28"/>
+      <stop offset="100%" stop-color="#0b0f14"/>
+    </linearGradient>
+    <linearGradient id="chuck" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#151c28"/>
+      <stop offset="50%" stop-color="#334455"/>
+      <stop offset="100%" stop-color="#0b0f14"/>
+    </linearGradient>
+  </defs>
+  <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+    <path d="M 40 0 L 0 0 0 40" fill="none" stroke="rgba(227,30,36,0.05)" stroke-width="1"/>
+  </pattern>
+  <rect width="400" height="240" fill="url(#grid)"/>
+  <rect x="-20" y="60" width="80" height="120" fill="url(#chuck)" rx="4"/>
+  <rect x="-20" y="50" width="60" height="140" fill="#0f1722"/>
+  <line x1="40" y1="60" x2="40" y2="180" stroke="#a9b4c2" stroke-width="2" opacity="0.3"/>
+  <rect x="60" y="80" width="160" height="80" fill="url(#metal)"/>
+  <rect x="220" y="95" width="80" height="50" fill="url(#metal)"/>
+  <polygon points="220,80 220,160 220,145 220,95" fill="#a9b4c2"/>
+  <line x1="40" y1="120" x2="340" y2="120" stroke="#a9b4c2" stroke-width="1" stroke-dasharray="10 5" opacity="0.5"/>
+  <path d="M120 160 Q180 190 240 160" fill="none" stroke="#e31e24" stroke-width="2" stroke-dasharray="4 4" opacity="0.6"/>
+  <path d="M120 80 Q180 50 240 80" fill="none" stroke="#e31e24" stroke-width="2" stroke-dasharray="4 4" opacity="0.6"/>
+  <polygon points="280,240 250,145 220,145 260,240" fill="#e31e24"/>
+  <polygon points="220,145 235,145 240,160" fill="#fff"/>
+  <circle cx="220" cy="145" r="10" fill="#e31e24" filter="blur(4px)" opacity="0.8"/>
+  <circle cx="220" cy="145" r="3" fill="#fff"/>
+  <path d="M220 145 L180 180 M220 145 L190 190 M220 145 L200 170" stroke="#ff4d4f" stroke-width="1.5" stroke-dasharray="3 3"/>
+</svg>
