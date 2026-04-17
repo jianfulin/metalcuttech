@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>測試頁面 - 檢查圖示版本</title>
+    <style>
+        body { font-family: Arial, sans-serif; padding: 20px; background: #1a1a1a; color: #fff; }
+        .test-card { background: #2a2a2a; padding: 20px; margin: 20px 0; border-radius: 8px; }
+        img { max-width: 300px; border: 2px solid #e31e24; }
+        .info { background: #333; padding: 10px; margin: 10px 0; border-radius: 4px; font-family: monospace; }
+        .success { color: #4CAF50; }
+        .error { color: #f44336; }
+    </style>
+</head>
+<body>
+    <h1>🔍 圖示版本測試</h1>
+    
+    <div class="test-card">
+        <h2>精密車削 (Turning)</h2>
+        <img src="/images/turning-flat.svg?t=1" alt="精密車削" id="turning-img">
+        <div class="info" id="turning-info">載入中...</div>
+    </div>
+    
+    <div class="test-card">
+        <h2>CNC 銑削 (Milling)</h2>
+        <img src="/images/milling-flat.svg?t=1" alt="CNC 銑削" id="milling-img">
+        <div class="info" id="milling-info">載入中...</div>
+    </div>
+    
+    <div class="test-card">
+        <h2>精密研磨 (Grinding)</h2>
+        <img src="/images/grinding-flat.svg?t=1" alt="精密研磨" id="grinding-img">
+        <div class="info" id="grinding-info">載入中...</div>
+    </div>
+    
+    <div class="test-card">
+        <h2>📋 檢查結果</h2>
+        <div class="info" id="result"></div>
+    </div>
+    
+    <script>
+        function checkImage(imgId, infoId) {
+            const img = document.getElementById(imgId);
+            const info = document.getElementById(infoId);
+            
+            img.onload = function() {
+                const src = img.src;
+                const isFlat = src.includes('-flat');
+                info.innerHTML = `
+                    <strong>狀態：</strong><span class="success">✅ 已載入</span><br>
+                    <strong>URL：</strong>${src}<br>
+                    <strong>版本：</strong>${isFlat ? '<span class="success">✅ 扁平化版本 (-flat)</span>' : '<span class="error">❌ 舊版本</span>'}<br>
+                    <strong>尺寸：</strong>${img.width} × ${img.height}px<br>
+                    <strong>自然尺寸：</strong>${img.naturalWidth} × ${img.naturalHeight}px
+                `;
+            };
+            
+            img.onerror = function() {
+                info.innerHTML = `<strong>狀態：</strong><span class="error">❌ 載入失敗</span>`;
+            };
+        }
+        
+        // 檢查所有圖示
+        checkImage('turning-img', 'turning-info');
+        checkImage('milling-img', 'milling-info');
+        checkImage('grinding-img', 'grinding-info');
+        
+        // 總體結果
+        setTimeout(() => {
+            const allImgs = document.querySelectorAll('img[src*="-flat"]');
+            const result = document.getElementById('result');
+            result.innerHTML = `
+                <strong>總計：</strong>找到 ${allImgs.length} 個扁平化圖示<br>
+                <strong>結論：</strong>${allImgs.length === 3 ? '<span class="success">✅ 所有圖示都已更新為扁平化版本！</span>' : '<span class="error">❌ 仍有圖示未更新</span>'}
+            `;
+        }, 1000);
+    </script>
+</body>
+</html>
